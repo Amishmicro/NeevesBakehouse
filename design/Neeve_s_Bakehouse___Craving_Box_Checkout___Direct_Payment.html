@@ -1,0 +1,546 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>Neeve's Bakehouse - Artisan Cloud Bakery</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error-container":"#ffdad6","on-tertiary-fixed-variant":"#354d2b","primary-fixed-dim":"#e2bfb2","on-secondary":"#ffffff","on-primary-fixed":"#2a170f","on-surface-variant":"#4f4440","tertiary-container":"#0c2206","surface-dim":"#dfd9d2","on-tertiary":"#ffffff","tertiary-fixed-dim":"#b3cfa3","on-primary-fixed-variant":"#5a4137","outline-variant":"#d3c3be","primary-fixed":"#ffdbcd","on-background":"#1d1b17","inverse-surface":"#32302c","surface-variant":"#e7e2db","surface-container-highest":"#e7e2db","on-secondary-fixed-variant":"#6d3a00","error":"#ba1a1a","tertiary-fixed":"#ceebbd","surface-container-low":"#f9f3ec","surface-container":"#f3ede6","on-tertiary-fixed":"#0b2005","on-error-container":"#93000a","secondary-fixed-dim":"#ffb77a","secondary-container":"#fea047","secondary-fixed":"#ffdcc2","on-surface":"#1d1b17","background":"#fef8f1","primary-container":"#2b1810","inverse-on-surface":"#f6f0e9","inverse-primary":"#e2bfb2","secondary":"#8f4e00","on-primary-container":"#9c7e73","surface-bright":"#fef8f1","outline":"#817470","surface-container-high":"#ede7e0","surface-tint":"#73584e","tertiary":"#000400","primary":"#070100","surface-container-lowest":"#ffffff","on-error":"#ffffff","surface":"#fef8f1","on-primary":"#ffffff","on-tertiary-container":"#728c65","on-secondary-fixed":"#2e1500","on-secondary-container":"#6d3a00"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"3rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-mobile":"1.25rem","gutter-mobile":"1rem","space-xs":"0.25rem"},"fontFamily":{"body-md":["Plus Jakarta Sans"],"display-lg":["Playfair Display"],"headline-lg":["Playfair Display"],"label-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"body-sm":["Plus Jakarta Sans"],"headline-xl-mobile":["Playfair Display"],"headline-xl":["Playfair Display"],"headline-sm":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Playfair Display"]},"fontSize":{"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"title-md":["18px",{"lineHeight":"26px","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(43,24,16,0.06)]"><div class="bg-primary-container text-surface px-margin-mobile lg:px-margin py-2 text-center text-label-sm tracking-wider flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px] text-secondary-fixed">arrow_back_ios_new</span><span>Fresh batches baking daily in small quantities • Order before 2 PM for same-day evening dispatch • Delivery across the city • 100% Eggless options available 🧁</span></div><div class="h-20 w-full max-w-[1320px] mx-auto px-gutter-mobile lg:px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm" data-path="todays-fresh-bakes" href="#"><img alt="Neeve's Bakehouse Logo" class="h-9 w-auto object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASkxTunsCWdkv-_xSuMntzbPdDcuouuqXLUg_n42d3i5wqPCWAlUPueuKedBbMJVAcuUf-GWbSarcCr9Ee16tyaG3IR_4gO53bFlLJpzGNuZRg26YLgjgB1Oruu85SopEt3Y-VwepfX2NGpEAqYxCT2hlnxb3aUODDHRVF3U0z5g0v_1oraJyN6F_DAw4mk_NskUEFQ4ig958UL8gMi_KhODimRUJwNh5g2NbMS_Iw0OxYBILSdGBa"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">Neeve's Bakehouse</span></a></div><nav class="hidden xl:flex items-center gap-space-lg"><a class="text-label-lg font-label-lg text-secondary font-bold underline decoration-2 underline-offset-8" href="#menu-showcase">Daily Fresh Menu</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-tubs">Dessert Tubs</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-brownies">Fudgy Brownies</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-cupcakes">Cupcakes</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#packaging-dispatch">Boutique Packaging</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface text-label-sm font-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span><span>📍 Delivering across the city</span></div><a aria-label="Visit Instagram" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a><a class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary text-on-secondary shadow-[0_4px_14px_rgba(217,130,43,0.3)] hover:bg-on-secondary-container transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span class="text-label-sm font-label-sm font-bold">Order via WhatsApp</span></a></div></div></header><main class="w-full pt-28 bg-surface"><div class="flex flex-col w-full">
+<!-- Subtle decorative ambient warm glow behind layout -->
+<div class="relative w-full max-w-[1320px] mx-auto px-gutter-mobile lg:px-gutter pb-space-xl">
+<div class="absolute -top-24 left-1/3 w-96 h-96 bg-secondary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-1/2 -right-20 w-80 h-80 bg-primary-container/5 rounded-full blur-2xl pointer-events-none -z-10"></div>
+<!-- Stepper Context Header & Countdown Banner -->
+<section class="pt-4 pb-6 space-y-4">
+<!-- Breadcrumb Progress Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-surface-container-low px-6 py-4 rounded-xl shadow-sm">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through opacity-70">1. Craving Box Review</span>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<span class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-md text-label-md shadow-sm">
+            2
+          </span>
+<span class="font-label-md text-label-md text-secondary font-bold tracking-wide">2. Delivery &amp; Dispatch Slot</span>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<span class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center font-label-md text-label-md font-semibold">
+            3
+          </span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">3. Payment Confirmation</span>
+</div>
+<!-- Express Direct badge -->
+<div class="inline-flex items-center gap-2 self-start md:self-auto px-3.5 py-1.5 rounded-full bg-surface-container-highest text-on-surface">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Direct Kitchen Checkout</span>
+</div>
+</div>
+<!-- Urgency Dispatch Timer Pill -->
+<div class="bg-primary-container text-surface px-5 py-3.5 rounded-xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-fixed text-[18px]">skillet</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm text-surface leading-tight">Dispatch Slot Reserved for Morning Batch</p>
+<p class="font-body-sm text-body-sm text-on-primary-container">Fresh small-batch baking cut-off at 2:00 PM today. Orders bake in fresh rotation.</p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-surface/10 px-4 py-2 rounded-full shrink-0 self-start sm:self-auto">
+<span class="material-symbols-outlined text-secondary-fixed text-[16px]">schedule</span>
+<span class="font-label-md text-label-md text-surface font-bold tracking-wider" id="countdown-timer">0:00 min left</span>
+</div>
+</div>
+</section>
+<!-- Main Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT COLUMN: Dispatch Information & Direct Payment -->
+<div class="lg:col-span-7 space-y-6">
+<!-- SECTION 1: Customer Contact & Dispatch Information -->
+<div class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-sm space-y-6">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-md">1</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Guest &amp; Delivery Details</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Where our couriers should deliver your cloche-sealed delights</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Step 1 of 2</span>
+</div>
+<!-- Contact Inputs -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="sm:col-span-2 space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-name">Full Recipient Name</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-name" placeholder="Lady Madeleine Vance" type="text" value="Eleanor St. Clair">
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-phone">Mobile Phone (SMS Slot Updates)</label>
+<div class="relative">
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-phone" placeholder="+1 (555) 019-2834" type="tel" value="+1 (415) 882-9014">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-on-surface-variant text-[18px]">call</span>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-email">Email Receipt &amp; Dispatch Tracking</label>
+<div class="relative">
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-email" placeholder="eleanor@atelier.com" type="email" value="eleanor.stclair@luxurycraves.com">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-on-surface-variant text-[18px]">mail</span>
+</div>
+</div>
+</div>
+<!-- Street Address -->
+<div class="space-y-4">
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-address">Street Address, Residence or Suite</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-address" placeholder="e.g. 742 Evergreen Terrace, Apt 4B" type="text" value="384 Bellevue Promenade, Penthouse 6B">
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-instructions">Doorstep Gate Code / Handover Note</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-instructions" placeholder="Ring concierge or key code #4102" type="text" value="Keycode #9021 - Please hand directly to concierge">
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="cust-zip">Postal Code</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="cust-zip" placeholder="94109" type="text" value="94109">
+</div>
+</div>
+</div>
+<!-- Dispatch Window Selectors -->
+<div class="space-y-3 pt-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-wider">Choose Dispatch Window</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Baked fresh 45 mins prior</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="dispatch-slots">
+<!-- Afternoon Slot -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container-high transition-all" id="slot-1-label">
+<input checked="" class="sr-only" name="dispatch_slot" type="radio" value="afternoon">
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">1:00 PM – 2:30 PM</span>
+<span class="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</div>
+<div class="space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dawn-Bake Run • Cooled to perfection</p>
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm font-bold pt-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Reserved for you</span>
+</div>
+</div>
+</label>
+<!-- Evening Golden Hour Slot -->
+<label class="cursor-pointer relative flex flex-col p-4 rounded-xl bg-surface-container-low opacity-80 hover:opacity-100 transition-all" id="slot-2-label">
+<input class="sr-only" name="dispatch_slot" type="radio" value="evening">
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-sm text-headline-sm text-primary">5:00 PM – 6:30 PM</span>
+<span class="w-5 h-5 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] opacity-0">check</span>
+</span>
+</div>
+<div class="space-y-1">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Golden Hour Run • Warm cloche handoff</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant pt-1">Ideal for evening dessert &amp; dinner guests</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Delicate Cloche Handling Checkbox -->
+<div class="flex items-start gap-3 p-3.5 rounded-lg bg-surface-container-low">
+<input checked="" class="mt-1 rounded text-secondary focus:ring-0 cursor-pointer" id="fragile-check" type="checkbox">
+<label class="cursor-pointer font-body-sm text-body-sm text-on-surface leading-tight" for="fragile-check">
+<span class="font-semibold text-primary">Fragile Crystal Cloche Dome pods:</span>
+              Require temperature-shielded upright carriage and hand-delivery to door (zero tilt policy).
+            </label>
+</div>
+<!-- Handwritten Gift Note / Cloche Ribbon Tag -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5" for="gift-ribbon-note">
+<span class="material-symbols-outlined text-[16px] text-secondary">redeem</span>
+<span>Handwritten Calligraphy Card &amp; Cloche Ribbon Tag (Complimentary)</span>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Optional</span>
+</div>
+<textarea class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="gift-ribbon-note" placeholder="Write a short message for the recipient (e.g., 'Happy Birthday Julianne! Warmest love, Eleanor')..." rows="2">To Julianne: The sweetest celebration for the sweetest friend! Savor the warm Kinder tub first. Happy Birthday!</textarea>
+</div>
+</div>
+<!-- SECTION 2: Direct Payment Method -->
+<div class="bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-sm space-y-6">
+<div class="flex items-center justify-between pb-2">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-md">2</span>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Instant Payment</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Direct encrypted checkout. No WhatsApp ordering needed.</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>256-Bit SSL Encrypted</span>
+</div>
+</div>
+<!-- Payment Options Tabs -->
+<div class="grid grid-cols-3 gap-2 p-1.5 rounded-xl bg-surface-container">
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-sm transition-all" id="tab-card" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">credit_card</span>
+<span>Card</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium transition-all" id="tab-oneclick" type="button">
+<span class="material-symbols-outlined text-[18px]">wallet</span>
+<span>Apple / Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-on-surface-variant hover:text-primary font-label-md text-label-md font-medium transition-all" id="tab-upi" type="button">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+<span>UPI / Transfer</span>
+</button>
+</div>
+<!-- Card Form Panel -->
+<div class="space-y-4 pt-1" id="panel-card">
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface-variant" for="card-num">Card Details</label>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-bold">VISA</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-bold">MC</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-bold">AMEX</span>
+</div>
+</div>
+<div class="relative">
+<input class="w-full pl-11 pr-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md tracking-wider focus:bg-surface-container-lowest transition-all" id="card-num" placeholder="4242 •••• •••• 4242" type="text" value="•••• •••• •••• 8842">
+<span class="material-symbols-outlined absolute left-3.5 top-3.5 text-on-surface-variant text-[18px]">credit_card</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="card-exp">Expiry MM / YY</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="card-exp" placeholder="MM/YY" type="text" value="09 / 28">
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="card-cvv">Security Code (CVC)</label>
+<div class="relative">
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="card-cvv" placeholder="•••" type="password" value="842">
+<span class="material-symbols-outlined absolute right-3.5 top-3.5 text-on-surface-variant text-[18px]">lock</span>
+</div>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="card-holder">Cardholder Name</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-all" id="card-holder" placeholder="Name as printed on card" type="text" value="Eleanor St. Clair">
+</div>
+</div>
+<!-- Alternative Methods Panel (Hidden initially) -->
+<div class="hidden space-y-4 pt-1" id="panel-oneclick">
+<div class="p-6 rounded-xl bg-surface-container-low text-center space-y-3">
+<span class="material-symbols-outlined text-[36px] text-primary">contactless</span>
+<p class="font-headline-sm text-headline-sm text-primary">Biometric One-Click Pay</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm mx-auto">Authorize instantly using Apple Pay FaceID or Google Wallet. Your dispatch slot will be confirmed immediately.</p>
+<button class="w-full max-w-xs mx-auto py-3 px-6 rounded-full bg-primary text-on-primary flex items-center justify-center gap-2 font-label-md text-label-md font-bold shadow-md hover:opacity-90 transition-all" type="button">
+<span>Pay with</span>
+<span class="font-bold tracking-tight"> Pay / G Pay</span>
+</button>
+</div>
+</div>
+<div class="hidden space-y-4 pt-1" id="panel-upi">
+<div class="p-5 rounded-xl bg-surface-container-low space-y-3">
+<label class="font-label-md text-label-md text-on-surface-variant" for="upi-id">Enter UPI ID / VPA Handle</label>
+<div class="flex gap-2">
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md" id="upi-id" placeholder="yourname@okbank" type="text">
+<button class="px-5 py-3 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md font-bold shrink-0" type="button">Verify</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Instant transfer available for all major bank UPI apps.</p>
+</div>
+</div>
+<!-- Kitchen & Trust Guarantees Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3">
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+<div>
+<p class="font-label-sm text-label-sm text-primary font-bold">Tamper Seal</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Intact cloche guarantee</p>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[20px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+<div>
+<p class="font-label-sm text-label-sm text-primary font-bold">100% Eggless</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Pure artisan certified</p>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_shipping</span>
+<div>
+<p class="font-label-sm text-label-sm text-primary font-bold">Courier Temp Lock</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Zero melted ganache</p>
+</div>
+</div>
+</div>
+<!-- Checkout CTA Button -->
+<div class="pt-2 space-y-3">
+<button class="w-full py-4 px-6 rounded-full bg-secondary text-on-secondary shadow-lg hover:bg-on-secondary-container transition-all flex items-center justify-center gap-3 group" id="btn-pay" type="button">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-110">lock</span>
+<span class="font-headline-sm text-headline-sm text-on-secondary tracking-wide">Pay $42.50 &amp; Confirm Fresh Dispatch</span>
+</button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-secondary">task_alt</span>
+<span>Your small-batch allocation is held safely until order completion.</span>
+</p>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: 'Your Craving Box' Order Summary -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Craving Box Card Container -->
+<div class="bg-surface-container-lowest p-6 sm:p-7 rounded-xl shadow-sm space-y-6">
+<div class="flex items-center justify-between pb-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">cookie</span>
+<h3 class="font-headline-md text-headline-md text-primary">Your Craving Box</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">5 hand-poured items • 6 authentic bakes</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold">Slot 1:00 PM</span>
+</div>
+<!-- Box Contents List -->
+<div class="space-y-4">
+<!-- Item 1: Caramel Loaded Kinder Nutella Tub -->
+<div class="flex items-start gap-3.5 p-3 rounded-xl bg-surface-container-low transition-all">
+<img alt="Caramel Loaded Kinder Nutella Tub" class="w-16 h-16 rounded-lg object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtH31Vv_y6Az6AJmTTKhvPVrYjep9Ty5968vR8WS5GYElMEGB9ZcpxhwH0SG5Rb6dxSOV6LX1dbXSkrUr8Qwm79hV7BHbLr3kWFoN3o7DaEs-mL8EnYgZVdYJ2EsHEc38ecOMxKEx-eW5PNsXVpTCBFFL9_63QTyEHtlGvSU5e4DMIA6ghh6cc7d_OdZeb6g01g15Cdy_vQQwKqqASwj1yKbveCAe7onVDhEg5o9L9ESesNj8JX2p4">
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-title-md text-title-md text-primary truncate">Caramel Kinder Nutella Tub</h4>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">$8.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">Rich fudge base, toasted hazelnut, Kinder bars</p>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Qty: 1 tub (280g)</span>
+<span class="text-secondary font-semibold">100% Eggless</span>
+</div>
+</div>
+</div>
+<!-- Item 2: Double Chocolate Cookie Pie -->
+<div class="flex items-start gap-3.5 p-3 rounded-xl bg-surface-container-low transition-all">
+<img alt="Double Chocolate Cookie Pie" class="w-16 h-16 rounded-lg object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXY6B6i4DN_WHEbTLZC7omWCb5SxezVFt_ThcvYqOJH11--ST1wcf2LOSo25kvC50tesUXsT4thzNIsYUDN4YOUZbKj2d3nXwsfHnFrOOtQXH3bakBidvhu0kmhWXKmcLsHc4Yubfqre_3UPKzlFz_kxh1W4w4dxk3jMS4e9QySrmhF1esT4Z6bLckecbHVK53hXr2JcLRaKVfKYHIdrj4yLPJ_cCAh42gKTShUtkYINynOCOcHtYt">
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-title-md text-title-md text-primary truncate">Double Chocolate Cookie Pie</h4>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">$7.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">Molten dark chocolate couverture center</p>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Qty: 1 deep-dish slice</span>
+<span class="text-secondary font-semibold">Warm to serve</span>
+</div>
+</div>
+</div>
+<!-- Item 3: Chocolate Cookie Bites with Warm Ganache Dip -->
+<div class="flex items-start gap-3.5 p-3 rounded-xl bg-surface-container-low transition-all">
+<img alt="Chocolate Cookie Bites with Ganache Dip" class="w-16 h-16 rounded-lg object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd8tIu691MzO6b7SPqKwBj1l1iEejLaAnIpR_0cKiIyGeZaPKK0SoAdLWzdEa8JvXLr4NHSaHybVvHho2lBTAtpe9XoIBYdeoV9DO6flOm8pVvBZkEeGe4td6wt0oSeaLi2E_x5R2qPRYCT-tqWM8yJkbzRn3ctYtyjigpD82rwB9jezUNMNLAb21N1pXh4jUTzv6sdWQ7KO4Q_1EeQxQ6suTOytMohFS9iEtNw21Z4J2-LVjI0jlj">
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-title-md text-title-md text-primary truncate">Cookie Bites + Ganache Dip</h4>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">$6.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">18 mini crisp bites + warm dipping tub</p>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Qty: 1 dipping set</span>
+<span class="text-secondary font-semibold">Belgian cocoa</span>
+</div>
+</div>
+</div>
+<!-- Item 4: Assorted Luxury Treat Box -->
+<div class="flex items-start gap-3.5 p-3 rounded-xl bg-surface-container-low transition-all">
+<img alt="Assorted Luxury Treat Box" class="w-16 h-16 rounded-lg object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7WlwFh_AHejCU8ImjNx5w10PP8S6gVi_6jX374y1tZGIimPVLdqbhUSLqpNFNaWmA7K9nBk3u1u9OaZeHpFcGWU1khQvgMx20pDArt77pyVdHqPIEoRBPqquvNXmI05EFW7suvt3UczljeXCjOTKOTU4MpDDxhf3EliHabfOlI5HhH6zp_XUnSX_-t8seiP_iWa7k0SY7_oqZa5B6YsRWCavOgbMdVb9DCpf5AC_IYAbGIyPs1Fsp">
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-title-md text-title-md text-primary truncate">Assorted Luxury Treat Box</h4>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">$14.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">Lotus Biscoff, marble blondie, crinkle squares</p>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Qty: 1 box (4 signature bakes)</span>
+<span class="text-secondary font-semibold">Tasting flight</span>
+</div>
+</div>
+</div>
+<!-- Item 5: Vanilla & Salted Caramel Swirl Cloches -->
+<div class="flex items-start gap-3.5 p-3 rounded-xl bg-surface-container-low transition-all">
+<img alt="Vanilla &amp; Salted Caramel Swirl Cloches" class="w-16 h-16 rounded-lg object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1wS6spmNbSMt06vIBvErQsouGlcB5athUEefW0Ak8RFjKs_fL5_lrwe62Ltkh2K4DM9CD536U8Y4Kl3qD430ljpaxAp9lEC21VaiWMKiGulrM1IeXjCa_s25nZqscVYrXgsJ-z42MOgE3veK6Uql6DLouqZyw4_L_IP3bU7dR3-fpicHb_S-s3Jn_gfDcuHQCtvQYUHW-SkDs91K-qJkJE2ZI50xR04L9i6ZAqRI36liyr7lm-Qya">
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h4 class="font-title-md text-title-md text-primary truncate">Caramel Swirl Cloche Pods</h4>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">$8.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 italic">Crystal dome protected, flaky sea-salt ribbon</p>
+<div class="flex items-center justify-between pt-1 font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Qty: 2 individual cloches</span>
+<span class="text-secondary font-semibold">Dome-sealed</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Voucher Code Input -->
+<div class="pt-2">
+<label class="font-label-md text-label-md text-on-surface-variant block mb-1.5" for="voucher-input">Sweet Craving Voucher or Club Code</label>
+<div class="flex items-center gap-2">
+<div class="relative flex-1">
+<input class="w-full pl-9 pr-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:bg-surface-container-lowest uppercase tracking-wider" id="voucher-input" placeholder="SWEETDAWN" type="text" value="DAWNBATCH">
+<span class="material-symbols-outlined absolute left-2.5 top-2.5 text-secondary text-[18px]">local_offer</span>
+</div>
+<button class="px-4 py-2.5 rounded-lg bg-surface-container-highest text-primary font-label-md text-label-md font-bold hover:bg-surface-container transition-colors shrink-0" type="button">
+                Applied
+              </button>
+</div>
+<p class="font-label-sm text-label-sm text-secondary pt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+<span>Coupon DAWNBATCH applied ($5.00 off morning run)</span>
+</p>
+</div>
+<!-- Pricing Breakdown Table -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-2.5">
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Craving Box Subtotal (5 items / 6 treats)</span>
+<span class="text-on-surface font-medium">$44.50</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-secondary font-medium">Dawn-Batch Small-Batch Discount</span>
+<span class="text-secondary font-bold">-$5.00</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<div class="flex items-center gap-1">
+<span class="text-on-surface-variant">Signature Crystal Cloche &amp; Eco Thermal</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant" title="Protective travel pod">info</span>
+</div>
+<span class="text-tertiary-fixed-dim font-bold">FREE <span class="text-on-surface-variant line-through font-normal text-label-sm">($3.00)</span></span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Same-Day Chilled Courier Delivery</span>
+<span class="text-on-surface font-medium">$3.00</span>
+</div>
+<!-- Grand Total -->
+<div class="pt-3 flex items-baseline justify-between">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Total Amount</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Taxes included • Receipt emailed</p>
+</div>
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg text-secondary font-bold leading-none">$42.50</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">USD</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Fresh-From-Oven Cloche Guarantee Card -->
+<div class="bg-primary-container text-surface p-6 rounded-xl shadow-sm space-y-3 relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-secondary/15 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">health_and_safety</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-surface">Our Fresh-From-Oven Promise</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">
+            If any of your crystal cloche pods arrive disturbed, smudged, or thermally softened during transit, we will dispatch an immediate replacement box directly from our evening 5:00 PM bake — no disputes, no return needed.
+          </p>
+<div class="flex items-center gap-2 pt-1 font-label-sm text-label-sm text-secondary-fixed font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Chef Neeve's Personal Quality Guarantee</span>
+</div>
+</div>
+<!-- Artisan Kitchen Transparency Widget -->
+<div class="bg-surface-container p-5 rounded-xl space-y-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Kitchen Batch Progress</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">88% Filled for 1:00 PM</span>
+</div>
+<!-- Custom Mini Progress Meter -->
+<div class="w-full h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 88%;"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Morning Bake: 42 / 48 boxes reserved</span>
+<span>Only 6 slots remain</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive tab behavior for payment methods
+  const tabCard = document.getElementById('tab-card');
+  const tabOneClick = document.getElementById('tab-oneclick');
+  const tabUpi = document.getElementById('tab-upi');
+  const panelCard = document.getElementById('panel-card');
+  const panelOneClick = document.getElementById('panel-oneclick');
+  const panelUpi = document.getElementById('panel-upi');
+
+  const tabs = [
+    { btn: tabCard, panel: panelCard },
+    { btn: tabOneClick, panel: panelOneClick },
+    { btn: tabUpi, panel: panelUpi }
+  ];
+
+  tabs.forEach(({ btn, panel }) => {
+    btn.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.btn.classList.remove('bg-surface-container-lowest', 'text-primary', 'font-bold', 'shadow-sm');
+        t.btn.classList.add('text-on-surface-variant', 'font-medium');
+        t.panel.classList.add('hidden');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-primary', 'font-bold', 'shadow-sm');
+      btn.classList.remove('text-on-surface-variant', 'font-medium');
+      panel.classList.remove('hidden');
+    });
+  });
+
+  // Slot selector interaction
+  const slotLabels = document.querySelectorAll('#dispatch-slots label');
+  slotLabels.forEach(label => {
+    label.addEventListener('click', () => {
+      slotLabels.forEach(l => {
+        l.classList.remove('bg-surface-container-high');
+        l.classList.add('bg-surface-container-low', 'opacity-80');
+        const icon = l.querySelector('.material-symbols-outlined');
+        if (icon) icon.classList.add('opacity-0');
+      });
+      label.classList.add('bg-surface-container-high');
+      label.classList.remove('bg-surface-container-low', 'opacity-80');
+      const activeIcon = label.querySelector('.material-symbols-outlined');
+      if (activeIcon) activeIcon.classList.remove('opacity-0');
+    });
+  });
+
+  // Countdown timer simulation
+  let secondsLeft = 18 * 60 + 42;
+  const timerElem = document.getElementById('countdown-timer');
+  if (timerElem) {
+    setInterval(() => {
+      if (secondsLeft > 0) {
+        secondsLeft--;
+        const mins = Math.floor(secondsLeft / 60);
+        const secs = secondsLeft % 60;
+        timerElem.textContent = `${mins}:${secs < 10 ? '0' : ''}${secs} min left`;
+      }
+    }, 1000);
+  }
+
+  // Pay button confirmation mock
+  const payBtn = document.getElementById('btn-pay');
+  if (payBtn) {
+    payBtn.addEventListener('click', () => {
+      payBtn.disabled = true;
+      payBtn.innerHTML = `
+        <span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span>
+        <span class="font-headline-sm text-headline-sm text-on-secondary">Confirming Cloche Reservation...</span>
+      `;
+      setTimeout(() => {
+        payBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[22px]">check_circle</span>
+          <span class="font-headline-sm text-headline-sm text-on-secondary">Reserved! Order #NB-9428 Freshly Baking</span>
+        `;
+        payBtn.classList.remove('bg-secondary');
+        payBtn.classList.add('bg-tertiary-fixed-dim', 'text-on-surface');
+      }, 1400);
+    });
+  }
+</script></main><footer class="w-full bg-primary-container text-inverse-on-surface"><div class="max-w-[1320px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Neeve's Bakehouse Logo" class="h-9 w-auto object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASkxTunsCWdkv-_xSuMntzbPdDcuouuqXLUg_n42d3i5wqPCWAlUPueuKedBbMJVAcuUf-GWbSarcCr9Ee16tyaG3IR_4gO53bFlLJpzGNuZRg26YLgjgB1Oruu85SopEt3Y-VwepfX2NGpEAqYxCT2hlnxb3aUODDHRVF3U0z5g0v_1oraJyN6F_DAw4mk_NskUEFQ4ig958UL8gMi_KhODimRUJwNh5g2NbMS_Iw0OxYBILSdGBa"><span class="font-headline-sm text-headline-sm text-surface">Neeve's Bakehouse</span></div><p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">Artisanal cloud kitchen bakes crafted in small batches. Made with Belgian couverture, slow-churned European butter, and delivered fresh across the city in tamper-evident crystal cloche pods.</p><div class="flex items-center gap-space-sm pt-2"><span class="material-symbols-outlined text-secondary-fixed text-[18px]">eco</span><span class="font-label-sm text-label-sm text-secondary-fixed">100% Pure Vegetarian &amp; Eggless kitchen options</span></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">How Cloud Ordering Works</h4><ol class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">1.</span> Select your authentic bakes from daily limited runs</li><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">2.</span> Choose an afternoon or evening dispatch slot</li><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">3.</span> Sealed cloche pods delivered damage-free to your door</li></ol><div class="pt-2"><a class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary text-on-secondary font-label-md text-label-md hover:bg-on-secondary-container transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span>WhatsApp Direct Order</a></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">Bakery Hours &amp; Slots</h4><div class="space-y-1 font-body-sm text-body-sm text-on-primary-container"><p><span class="text-surface font-semibold">Daily Kitchen Bake:</span> 8:00 AM – 7:00 PM</p><p><span class="text-surface font-semibold">Dispatch Runs:</span> 1:00 PM &amp; 6:00 PM</p><p class="text-label-sm text-secondary-fixed-dim pt-1">Freshness guarantee: Baked same-day, never frozen</p></div><div class="pt-2"><p class="font-label-sm text-label-sm text-on-primary-container">Follow along on Instagram: <a class="text-secondary-fixed font-semibold hover:underline" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank">@neeves_bakehouse</a></p></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">Secret Weekend Drops</h4><p class="font-body-sm text-body-sm text-on-primary-container">Join our VIP list for secret off-menu treat drops and limited holiday dessert batch alerts.</p><div class="flex items-center gap-2 pt-1"><input class="w-full px-3 py-2 rounded-lg bg-inverse-surface text-surface placeholder:text-on-surface-variant font-body-sm text-body-sm border-0 focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Your email address..." type="email"><button class="px-4 py-2 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md whitespace-nowrap hover:bg-on-secondary-container transition-all">Join</button></div></div></div><div class="border-t border-inverse-surface/40 pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-primary-container"><p>© 2025 Neeve's Bakehouse Cloud Kitchen Co. All handcrafted rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-surface transition-colors" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank">Instagram</a><a class="hover:text-surface transition-colors" href="https://wa.me/" rel="noopener noreferrer" target="_blank">WhatsApp Kitchen</a><a class="hover:text-surface transition-colors" href="#">Dietary &amp; Allergen Guide</a></div></div></div></footer>
+
+</body></html>

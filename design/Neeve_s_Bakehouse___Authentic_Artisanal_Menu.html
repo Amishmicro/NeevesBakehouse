@@ -1,0 +1,789 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><title>Neeve's Bakehouse - Artisan Cloud Bakery</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error-container":"#ffdad6","on-tertiary-fixed-variant":"#354d2b","primary-fixed-dim":"#e2bfb2","on-secondary":"#ffffff","on-primary-fixed":"#2a170f","on-surface-variant":"#4f4440","tertiary-container":"#0c2206","surface-dim":"#dfd9d2","on-tertiary":"#ffffff","tertiary-fixed-dim":"#b3cfa3","on-primary-fixed-variant":"#5a4137","outline-variant":"#d3c3be","primary-fixed":"#ffdbcd","on-background":"#1d1b17","inverse-surface":"#32302c","surface-variant":"#e7e2db","surface-container-highest":"#e7e2db","on-secondary-fixed-variant":"#6d3a00","error":"#ba1a1a","tertiary-fixed":"#ceebbd","surface-container-low":"#f9f3ec","surface-container":"#f3ede6","on-tertiary-fixed":"#0b2005","on-error-container":"#93000a","secondary-fixed-dim":"#ffb77a","secondary-container":"#fea047","secondary-fixed":"#ffdcc2","on-surface":"#1d1b17","background":"#fef8f1","primary-container":"#2b1810","inverse-on-surface":"#f6f0e9","inverse-primary":"#e2bfb2","secondary":"#8f4e00","on-primary-container":"#9c7e73","surface-bright":"#fef8f1","outline":"#817470","surface-container-high":"#ede7e0","surface-tint":"#73584e","tertiary":"#000400","primary":"#070100","surface-container-lowest":"#ffffff","on-error":"#ffffff","surface":"#fef8f1","on-primary":"#ffffff","on-tertiary-container":"#728c65","on-secondary-fixed":"#2e1500","on-secondary-container":"#6d3a00"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"3rem","space-md":"1rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-mobile":"1.25rem","gutter-mobile":"1rem","space-xs":"0.25rem"},"fontFamily":{"body-md":["Plus Jakarta Sans"],"display-lg":["Playfair Display"],"headline-lg":["Playfair Display"],"label-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"body-sm":["Plus Jakarta Sans"],"headline-xl-mobile":["Playfair Display"],"headline-xl":["Playfair Display"],"headline-sm":["Playfair Display"],"title-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-md":["Playfair Display"]},"fontSize":{"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-xl-mobile":["30px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"title-md":["18px",{"lineHeight":"26px","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(43,24,16,0.06)]"><div class="bg-primary-container text-surface px-margin-mobile lg:px-margin py-2 text-center text-label-sm tracking-wider flex items-center justify-center gap-2"><span class="material-symbols-outlined text-[14px] text-secondary-fixed">arrow_back_ios_new</span><span>Fresh batches baking daily in small quantities • Order before 2 PM for same-day evening dispatch • Delivery across the city • 100% Eggless options available 🧁</span></div><div class="h-20 w-full max-w-[1320px] mx-auto px-gutter-mobile lg:px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm" data-path="todays-fresh-bakes" href="#"><img alt="Neeve's Bakehouse Logo" class="h-9 w-auto object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4toHYSs5A7-5v4b7vUaT3W3W8xmZauvidMJxx9hYCRqGZtiTrIIUY1an3ZnL9Xu0XHayDNQtYqibJcT_pYotEQKc1n1hh9SH49CLGNbJVdeIIBKlAy0sskjkrv4ZwCArR9jezP-kREfDJaulHoTr6vtuzTILuMI51TShKeP1OdZc4qqBtNsTQNxuyqFbb4u_CUskgh29A6W8TtwKgL9wNUSOtIwGl4iJFHpSJ-r670xRbgbcveuqR"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">Neeve's Bakehouse</span></a></div><nav class="hidden xl:flex items-center gap-space-lg"><a class="text-label-lg font-label-lg text-secondary font-bold underline decoration-2 underline-offset-8" href="#menu-showcase">Daily Fresh Menu</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-tubs">Dessert Tubs</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-brownies">Fudgy Brownies</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#category-cupcakes">Cupcakes</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" href="#packaging-dispatch">Boutique Packaging</a></nav><div class="flex items-center gap-space-sm shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container text-on-surface text-label-sm font-label-sm"><span class="material-symbols-outlined text-[16px] text-secondary">location_on</span><span>📍 Delivering across the city</span></div><a aria-label="Visit Instagram" class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a><a class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary text-on-secondary shadow-[0_4px_14px_rgba(217,130,43,0.3)] hover:bg-on-secondary-container transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span class="text-label-sm font-label-sm font-bold">Order via WhatsApp</span></a></div></div></header><main class="w-full pt-28 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface-container-low via-surface to-background px-gutter-mobile lg:px-margin py-space-xl">
+<div class="max-w-[1320px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Column: Copy & CTAs -->
+<div class="lg:col-span-6 flex flex-col items-start gap-space-md z-10">
+<!-- Live Batch Micro-pill -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Morning Oven Run • Authentic Small Batches</span>
+</div>
+<!-- Evocative Display Headline -->
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight leading-[1.08]">
+          Fresh Small-Batch Bakes. <br>
+<span class="italic font-display-lg text-secondary">Pure Unapologetic</span> Indulgence.
+        </h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+          Artisanal cloud kitchen bakes crafted in small batches. Made with Belgian couverture, slow-churned European butter, and delivered fresh across the city.
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-space-sm pt-2 w-full sm:w-auto">
+<a class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg shadow-[0_8px_20px_rgba(217,130,43,0.35)] hover:bg-on-secondary-container hover:scale-[1.02] active:scale-[0.98] transition-all" href="#menu-showcase">
+<span class="material-symbols-outlined text-[20px]">cookie</span>
+<span>Explore Menu</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-primary-container text-surface font-label-lg text-label-lg hover:bg-surface-variant hover:text-on-surface transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">chat</span>
+<span>Quick Order via WhatsApp</span>
+<span class="text-[11px] font-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">⚡ 2 min response</span>
+</a>
+</div>
+<!-- Quick Trust Pill Row -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-4 w-full">
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-secondary text-[18px]">oven_gen</span>
+<span class="font-label-sm text-label-sm text-on-surface leading-tight">Daily Dawn Bake</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface leading-tight">Belgian Couverture</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-secondary text-[18px]">moped</span>
+<span class="font-label-sm text-label-sm text-on-surface leading-tight">Same-Day Dispatch</span>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-secondary text-[18px]">eco</span>
+<span class="font-label-sm text-label-sm text-on-surface leading-tight">100% Eggless Options</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual Hero Media with Authentic Photo -->
+<div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[540px] aspect-square rounded-3xl overflow-hidden shadow-[0_20px_45px_rgba(43,24,16,0.18)] bg-surface-container group">
+<img alt="Caramel Loaded Kinder Nutella Tub - Artisanal dessert tub packed with chocolate brownie chunks, rich Nutella, hazelnut spread and Kinder chocolate" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIci5Q1Wk9DxRiRl7fyplx3xZGgEqHH3n8Qi-54MqNcs-0Yr8Cl6kyJhwXBfVZbMFMQUyNwyP6PI7m2rTBDxttbQXl8Ee4DGjvNIj_PTgnajDOSixvs0XWRRmG7d5cHvnOoe84j4_vS4Z_W-YgeZJMoErjIbvALYpFpFsESj3xdpNa_6Y1Z-br3pjzALI5WNs3uUmbB1Yp-26unqwYvuaRjulGjEwVXrSGq1ER_X-J0qm3xprmrR8r">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
+<!-- Top-Left Urgent Stock Pill -->
+<div class="absolute top-4 left-4 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-lowest/95 backdrop-blur-md shadow-md text-on-surface">
+<span class="text-secondary text-sm">✨</span>
+<span class="font-label-sm text-label-sm font-bold">Loaded Kinder &amp; Nutella</span>
+</div>
+<!-- Top-Right Couverture Badge -->
+<div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container/90 backdrop-blur-md text-surface text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary-fixed">workspace_premium</span>
+<span>Handcrafted Daily</span>
+</div>
+<!-- Bottom Customer Rating Overlay Card -->
+<div class="absolute bottom-4 left-4 right-4 sm:left-6 sm:right-auto flex items-center gap-3.5 px-4 py-2.5 rounded-2xl bg-surface-container-lowest/95 backdrop-blur-md shadow-lg">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-bold text-title-md">
+              ★
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-bold">Caramel Loaded Kinder Nutella Tub</p>
+<p class="font-label-sm text-label-sm text-secondary font-semibold">Chef's Showstopper Centerpiece • $8.50</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- LIVE BAKE-RUN COUNTDOWN STRIP -->
+<section class="w-full bg-surface-container py-3 px-gutter-mobile lg:px-margin border-y border-outline-variant/30">
+<div class="max-w-[1320px] mx-auto flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left">
+<div class="flex items-center gap-2 justify-center md:justify-start">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></span>
+<p class="font-body-sm text-body-sm text-on-surface"><strong class="font-semibold text-primary">Live Cloud Kitchen Status:</strong> Morning batches freshly cooled &amp; cloche-sealed. Next dispatch window closes at <span class="font-bold text-secondary">2:00 PM</span>.</p>
+</div>
+<div class="flex items-center gap-2 justify-center md:justify-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Today's Batch Capacity:</span>
+<div class="w-36 h-2 rounded-full bg-surface-variant overflow-hidden">
+<div class="bg-secondary h-full rounded-full w-[82%]"></div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-secondary">82% Booked</span>
+</div>
+</div>
+</section>
+<!-- SENSORY CRAVING CATEGORY TABS / FILTER BAR -->
+<section class="w-full py-space-lg px-gutter-mobile lg:px-margin bg-surface" id="menu-showcase">
+<div class="max-w-[1320px] mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-2 mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Handcrafted Collections</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Explore Today's Fresh Bakes</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Authentic small-batch creations made fresh every morning. Filter by collection or assemble your custom treat box.</p>
+</div>
+<!-- Categories Pills Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5" id="craving-filters">
+<button class="category-btn group text-left p-3 rounded-2xl bg-secondary text-on-secondary transition-all shadow-sm flex flex-col justify-between" onclick="filterCategory('all', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-[20px]">restaurant_menu</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-surface-container-lowest/20">All 11</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Full Menu</span>
+<span class="font-label-sm text-[11px] opacity-85 block">Fresh Out of Oven</span>
+</button>
+<button class="category-btn group text-left p-3 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all text-on-surface flex flex-col justify-between" onclick="filterCategory('cupcakes', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">cake</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-surface-variant text-on-surface-variant">4 Bakes</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Cupcakes</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Cloche domes &amp; trays</span>
+</button>
+<button class="category-btn group text-left p-3 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all text-on-surface flex flex-col justify-between" onclick="filterCategory('brownies', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">cookie</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-secondary-fixed text-on-secondary-fixed">3 Bakes</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Fudgy Brownies</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Slabs &amp; treat boxes</span>
+</button>
+<button class="category-btn group text-left p-3 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all text-on-surface flex flex-col justify-between" onclick="filterCategory('cookies', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">bakery_dining</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-surface-variant text-on-surface-variant">2 Bakes</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Cookie with Dips</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Bowls with warm dips</span>
+</button>
+<button class="category-btn group text-left p-3 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all text-on-surface flex flex-col justify-between" onclick="filterCategory('tiramisu', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">local_cafe</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-tertiary-fixed text-on-tertiary-fixed">1 Tub</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Artisanal Tiramisu</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Espresso savoiardi</span>
+</button>
+<button class="category-btn group text-left p-3 rounded-2xl bg-surface-container hover:bg-surface-container-high transition-all text-on-surface flex flex-col justify-between" onclick="filterCategory('tubs', this)">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-secondary text-[20px]">icecream</span>
+<span class="px-2 py-0.5 rounded-full text-[10px] font-label-sm bg-secondary-fixed text-on-secondary-fixed">2 Tubs</span>
+</div>
+<span class="font-title-md text-[16px] block leading-snug font-bold">Dessert Tubs</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant block">Loaded Kinder &amp; Pies</span>
+</button>
+</div>
+</div>
+</section>
+<!-- COMPREHENSIVE AUTHENTIC PRODUCTS GRID -->
+<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container-low">
+<div class="max-w-[1320px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="menu-cards-container">
+<!-- PRODUCT 1: Caramel Loaded Kinder Nutella Tub -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="tubs" id="category-tubs">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Caramel Loaded Kinder Nutella Tub" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIci5Q1Wk9DxRiRl7fyplx3xZGgEqHH3n8Qi-54MqNcs-0Yr8Cl6kyJhwXBfVZbMFMQUyNwyP6PI7m2rTBDxttbQXl8Ee4DGjvNIj_PTgnajDOSixvs0XWRRmG7d5cHvnOoe84j4_vS4Z_W-YgeZJMoErjIbvALYpFpFsESj3xdpNa_6Y1Z-br3pjzALI5WNs3uUmbB1Yp-26unqwYvuaRjulGjEwVXrSGq1ER_X-J0qm3xprmrR8r">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm font-bold shadow-sm">Best Seller</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+<span>Loaded Kinder &amp; Nutella</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Caramel Loaded Kinder Nutella Tub</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$8.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Crushed fudge brownie base lavishly drizzled with hazelnut Nutella, salted caramel pearls, Kinder chocolate bars, and crisp wafer crunch.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1 text-on-tertiary-container"><span class="material-symbols-outlined text-[14px]">eco</span>Eggless available</span>
+<span class="text-secondary font-semibold">Generous Share Tub</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Caramel Loaded Kinder Nutella Tub', 8.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 2: Double Chocolate Cookie Pie -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="tubs">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Double Chocolate Cookie Pie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyZAVYpkoAP80rLVtwD-M_k0n3HcZlaiQm5fGlVVprUvvhV3txoh0DP-3ih2xz3kBjjKxo5tMohRa13gM1jdRqKkwI-M-PQqxv4IVQRYEOx4G04uftW2jSBmH2Uiwbt4w-uGziJhSrKAXNFTzp-oNWhk75IM9oiPSYA2cHpj0UohofWFSv6ngUGtf3U5B21rVCFfLbrlGWpVlqnvVOrIFk-rEbVUYreHB8Jhl3Ipot7LdKL6SBkPKj">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-surface text-label-sm font-label-sm font-bold shadow-sm">Chef's Signature / Melts Warm</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">device_thermostat</span>
+<span>Warm 15s for molten center</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Double Chocolate Cookie Pie</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$7.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Five decadent warm double-chocolate cookie pie wedges baked inside an artisan tub with molten dark Belgian chocolate centers.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span>Freshly baked wedges</span>
+<span class="text-secondary font-semibold">Artisan Craft Tub</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Double Chocolate Cookie Pie', 7.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 3: Chocolate Cookie Bites with Ganache Dip -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cookies">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Chocolate Cookie Bites with Ganache Dip" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRZvTfqfu_zgBOlU15GhaK0WbQvogxPMgf1XomS8MeHhYwU2N2uwQVizvNT7FCQp7YLgHpPrhRaUKCa_v2stX3-lmcsaubNDF6eR6mEbB3p1e2lTUzJ-ebTQ_gzk2gEM9F08E2PfXyCSzjLgOsUpoR2N7yc79hwpp0s8Lnn804cEtrO_A8ELysl2j-YBUWsztnC4ZnuPZQ2Rn0B_55KuExdsWT0w_NUrQomEU9rCD82jmRieVIz8tt">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm font-bold shadow-sm">Dip &amp; Indulge</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">cookie</span>
+<span>Crisp Bites + Rich Ganache</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Chocolate Cookie Bites with Ganache Dip</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$6.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Boutique bowl of bite-sized crisp double chocolate cookies paired with an indulgent tub of warm Belgian chocolate ganache.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">restaurant</span>Separate dip pod</span>
+<span class="text-secondary font-semibold">18–20 Mini Bites</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Cookie Bites with Ganache Dip', 6.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 4: Cookie Bites with Salted Caramel & White Ganache Dip -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cookies">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Cookie Bites with Salted Caramel &amp; White Ganache Dip" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRNH-pvYurGHGJLbeIMbDB83XPmaviIkob0bgHNZRw-rRpP6kN96fUXRifAMnmFk3WJiqD9PFzPkrQQnSzAcstWjfy5te8H8dyKwtFjxuQ1rMU6lOF6gzjXfqrKLr1f60ifQ4HhO4-uVwSVHBw2pc_LG3Eu9EEvEUKfzdbvf-FI9olo6GVet_k600tb4WkqsCuLSwMkhw61AIwHHHNFGPVbrJ-TOiVVdxT-JR4p3LF7ogSEfb7Mqe5">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm font-bold shadow-sm">Fan Favorite</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">star</span>
+<span>Dual-Flavor Velvety Dip</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Cookie Bites with Salted Caramel &amp; White Ganache</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$6.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Tender cocoa cookie bites served with a velvety tub of handcrafted salted caramel and white chocolate cream dip.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1 text-on-tertiary-container"><span class="material-symbols-outlined text-[14px]">eco</span>Eggless available</span>
+<span class="text-secondary font-semibold">Tasting Tub</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Cookie Bites with Caramel &amp; White Ganache', 6.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 5: Classic Espresso Tiramisu Tubs -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="tiramisu">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Classic Espresso Tiramisu Tubs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfPfMsP4KnOwjCphuRybB__VEDl8ewy_zGLC9f0lfHCPza7o9gH6wZGlSZdPVBd40iMBw07-u3btj5zQ-b5lt2Lh-hCRr2kf1ufc0zx5oqN2YXExpU4E-eOkvTbKqgTmEApb-jlrkAMa1KuWrWdFdhMm26noyA33DR6HC8tFK6LUB1M6gZKbES7GeaBsJQk51iI47os7GKpHgVgV2k6x2uCojqSktg4tdAIXn9NU91w9kTZgldNrAE">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-surface text-label-sm font-label-sm font-bold shadow-sm">Signature Chilled Tub</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">ac_unit</span>
+<span>Chilled &amp; Sealed</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Classic Espresso Tiramisu Tubs</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$7.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Authentic Italian savoiardi soaked in rich espresso, layered with silky mascarpone cream and generous cocoa dust in sealed craft tubs.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">coffee</span>Italian Roast Beans</span>
+<span class="text-secondary font-semibold">Pack of 2: $13.00</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Classic Espresso Tiramisu Tub', 7.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 6: Assorted Luxury Treat Box -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="brownies" id="category-brownies">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Assorted Luxury Treat Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9TFR-ocXdZt9KGco60G0aGPsMz9QO2tgFmt6lXyHaHX3T2NdNBbzA1zSCTeMGmScH3_9INpiGiCO8mYtfZ_AWXBLftWGYyNRG_g9PHQfOhC_MX51s25w38Abupd5wFlZwu6Sfym7jgDBzLQQkJiQL-iiviKCOxdYI54kBGLEyvRwBx1lSdTThbLKvuy-ZtyKWdUuWTc8dy1w4yWQlMcIupwQgLGKEyNv924wexnS_5PY-nyTGrKki">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm font-bold shadow-sm">Box of 6</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">inventory_2</span>
+<span>Lotus Biscoff &amp; Blondies</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Assorted Luxury Treat Box</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$14.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Variety gift box featuring Lotus Biscoff crumbles, marbled blondie squares, walnut fudge, and classic crinkle-top Belgian brownies.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1 text-on-tertiary-container"><span class="material-symbols-outlined text-[14px]">eco</span>Eggless available</span>
+<span class="text-secondary font-semibold">6 Distinct Squares</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Assorted Luxury Treat Box', 14.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 7: Fudgy Crinkle-Top Brownie Slabs -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="brownies">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Fudgy Crinkle-Top Brownie Slabs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdQilS0Ps0XcZTAk69wikICMdi2LhlEgsgTmNcXXpBMKxHzCGWZ9GClCCgGWQ2klqOYn7BojzK-ja8LIaMAxUQmN3CW7K7fTZa00yBmDdKztGwIMF529FGiQJNsnR2rxX6DZs_jsMImvnMgGIeUBXQjUT6NirjeP6rbkrz8cw8ZGpfEAA-0bzP9_hxpISMRIqelbA1q890iFbQCUI3BFMkTdSm3FDBgbPesxA2nPHw1ZpsbJKe_hOe">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-surface text-label-sm font-label-sm font-bold shadow-sm">Twin Box</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>Kraft Window Box</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Fudgy Crinkle-Top Brownie Slabs</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$9.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Thick, gooey 70% dark chocolate brownie slabs baked to a delicate crackly crust in eco-friendly Kraft gift boxes.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">scale</span>Heavyweight slabs</span>
+<span class="text-secondary font-semibold">Two Generous Slabs</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Fudgy Crinkle-Top Brownie Slabs', 9.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 8: Individual Cloche Brownie Pods -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="brownies">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Individual Cloche Brownie Pods" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbA5qhaDBrigumxqvuzutfzJlytATMKcL1yBTjKFnUlUu66c4UjxEZmGApHr9gQCt83lnv00bY54mG1w_HS96ACVZCw8cJQIkp1pG8TCq--4VvTMJr7UDXz6KsCfiq83mZiOO-x9ZW2l0BlOK4sufjKoPI_ekdaAkmu_c6I-qav8q4bB9_DIsI8EmczM0Kh0VrUj542cLSQFAVGcmY4kHc1A_AWIjo_TGyZ51nv4Lvh9paD1txxhU8">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm font-bold shadow-sm">Batch Baked Daily</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<span>Protective Sealed Pods</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Individual Cloche Brownie Pods</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$3.50</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Freshly sliced single-serve fudge brownies sealed in protective individual pods for maximum freshness and gift catering.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1 text-on-tertiary-container"><span class="material-symbols-outlined text-[14px]">eco</span>Eggless Available</span>
+<span class="text-secondary font-semibold">Bulk Box of 10: $32.00</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Individual Cloche Brownie Pod', 3.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 9: Vanilla & Salted Caramel Swirl Cloches -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cupcakes" id="category-cupcakes">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Vanilla &amp; Salted Caramel Swirl Cloches" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaUnrwNA1ZcdtiYT67UJBN_rYX2-WXOdlUIu-oL6SxC7eXb9YWycg1YJzCq5tX_KCYsoXPQ0IxHZxnMBhi0INQMhJQ8EgDN7z9IicYr5y-Lmv-3Y_vu42fF6jaegkE4zbuuKpS6Ii1ngPq9ZkM4dR8vfrSLC-lSK_YnrolrKSb0-e3qh_olWCXghkdYNhACWalhjTbFRfEOzTguJw-su6SC1rOCxHkwR2ehrw9B13PbJjiIf8RjPTJ">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary text-label-sm font-label-sm font-bold shadow-sm">Boutique Cloche</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_cafe</span>
+<span>Salted Caramel Drizzle</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanilla &amp; Salted Caramel Swirl Cloches</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$4.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Fluffy vanilla bean sponge crowned with whipped Italian meringue buttercream and warm caramel drizzle in crystal cloche domes.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">shield</span>Tamper-evident dome</span>
+<span class="text-secondary font-semibold">Box of 4: $15.00</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Caramel Swirl Cupcake Cloche', 4.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 10: Pastel Party Rainbow Cupcake Tray -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cupcakes">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Pastel Party Rainbow Cupcake Tray" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh35ew9T4vucoFUfB_p_Jvc8fimwDCujtCpHjQ3ZJ-h4mSdRxBhem8Nj6tQ3nheW76O4760gBrabFBIUudUezDL9R40OKc_SMs4mD_u-MvOqXd8Ad-QeqNfCYbLyVspqU2JklvxZ6qnCqf5WdEYd3NJuQAu93felRaDffhiQ7iOaK_E5G_L3MAMHZXGCN_z_BhTBJOZro4G71bEl2OfbPa644VApmRLsQkO9ZcM_PDI7qdaOpolwjk">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-surface text-label-sm font-label-sm font-bold shadow-sm">Celebration Special</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">palette</span>
+<span>Pastel Rainbow Tray</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Pastel Party Rainbow Cupcake Tray</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$18.00 / Dozen</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Vibrant rainbow assortment of moist, pastel-hued celebration cupcakes freshly cooled and ready for joyful occasions.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1 text-on-tertiary-container"><span class="material-symbols-outlined text-[14px]">eco</span>Eggless available</span>
+<span class="text-secondary font-semibold">12 Party Cupcakes</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Pastel Rainbow Cupcake Tray', 18.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 11: Bespoke Crystal Cloche Dome Pods -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cupcakes">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Bespoke Crystal Cloche Dome Pods" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr5AprPc2rNEDPcgFf1fNgNhMP2v2_PKhkRbWRpfjTRxPpFYnS-YC3zipHw_shYGOWJxedu1J42DiYli8nti-BuJjCuQplQlb7Uby8opBq-A0qYqDwxqBCnF9jgqa1Dnrdeb2rybdavipLlnqGVVpfx20QI7CS5XlLiyqR4KyN09rVcEMVf-u7zl_5Bo5gdlUl3qzKWn8YDxr8-gqfPgvWw4W6HSgHKvyrBYi5hID-ZSZFe1a6HU9Z">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm font-bold shadow-sm">Damage-Free Delivery</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>Sealed Crystal Cloches</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Bespoke Crystal Cloche Dome Pods</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$4.00 ea</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Golden sponge cupcakes with elegant whipped white frosting swirled in tamper-evident crystal clear protective cloches.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">verified</span>Pristine frosting</span>
+<span class="text-secondary font-semibold">Individual Pod</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Crystal Cloche Dome Cupcake', 4.00)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+<!-- PRODUCT 12: Festive Rosette Cupcakes -->
+<article class="product-card flex flex-col bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group" data-item-category="cupcakes">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-container">
+<img alt="Festive Rosette Cupcakes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6JGyxXz4uJdeSh5obNCQhVagnepVE-5eRgliqEIja1Y1hstH61x9SIZpTDX7De_WBGtgm1SRjwcaDEE11GlXWNOuPRBLOrIouhU05cjC1n0vlcz_-qndEYew8a1KZsUY4r4dV_UiBDWRO_5v-Vzf1jm5wRrezCSTI3vmq0B2TlUYwKsExTtAIqIt5x2qVaHX_T3pMcR2yg-uxy3rCbJt0NFADYPpeYibkgPsGcik7L1Sltx1t2pMs">
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-label-sm font-label-sm font-bold shadow-sm">Party Favors</span>
+<div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">celebration</span>
+<span>Hand-Piped Rosettes</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div>
+<div class="flex items-center justify-between gap-2 mb-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Festive Rosette Cupcakes</h3>
+<span class="font-title-md text-title-md font-bold text-secondary">$4.50 ea</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Pastel pink and ocean blue rosette frosted cupcakes with sugar pearls, individually domed for wedding and party favors.
+        </p>
+</div>
+<div class="pt-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">card_giftcard</span>Gifting ready</span>
+<span class="text-secondary font-semibold">Set of 6: $24.00</span>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-surface-container hover:bg-secondary hover:text-on-secondary transition-all font-label-md text-label-md text-primary font-bold active:scale-[0.98]" onclick="addToCravingBox('Festive Rosette Cupcake', 4.50)">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add to Craving Box</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Custom Box Banner -->
+<div class="mt-space-xl p-space-md md:p-space-lg rounded-3xl bg-primary-container text-surface flex flex-col md:flex-row items-center justify-between gap-space-md shadow-xl">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-2xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[32px]">inventory_2</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-surface">Curate a "Bespoke Craving Box" of 4 or 6</h4>
+<p class="font-body-sm text-body-sm text-on-primary-container">Mix your favorite fudgy brownies, cookie dips, tiramisu tubs, and cloche cupcakes with luxury ribbon presentation.</p>
+</div>
+</div>
+<a class="shrink-0 px-6 py-3 rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-md hover:bg-on-secondary-container transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+          Order Custom Box via WhatsApp
+        </a>
+</div>
+</div>
+</section>
+<!-- PACKAGING & DISPATCH HIGHLIGHTS SECTION -->
+<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface" id="packaging-dispatch">
+<div class="max-w-[1320px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Uncompromising Quality &amp; Care</span>
+<h2 class="font-headline-xl text-headline-xl text-primary mt-1">Boutique Packaging &amp; Fresh Dispatch</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+          From our ovens to your doorstep, every single treat is protected by our signature tamper-evident dome pods and eco-chic thermal boxes.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Pillar 1 -->
+<div class="p-space-lg rounded-3xl bg-surface-container flex flex-col items-start gap-space-sm hover:-translate-y-1.5 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-primary text-on-primary flex items-center justify-center font-bold text-title-md">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Crystal Cloche Dome Pods</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Every cupcake and individual brownie slice is sealed in its own individual crystal-clear cloche dome. Zero frosting damage during delivery, guaranteed.
+          </p>
+<div class="mt-auto pt-2 flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>Tamper-evident &amp; pristine finish</span>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="p-space-lg rounded-3xl bg-surface-container flex flex-col items-start gap-space-sm hover:-translate-y-1.5 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-secondary text-on-secondary flex items-center justify-center font-bold text-title-md">
+<span class="material-symbols-outlined text-[24px]">oven_gen</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Dawn Small-Batch Baking</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            We don't hold frozen stock. Batches are mixed and baked fresh every dawn using European butter, real vanilla beans, and 70% dark Belgian couverture.
+          </p>
+<div class="mt-auto pt-2 flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">scale</span>
+<span>Pure small-batch authenticity</span>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="p-space-lg rounded-3xl bg-surface-container flex flex-col items-start gap-space-sm hover:-translate-y-1.5 transition-all">
+<div class="w-12 h-12 rounded-2xl bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-bold text-title-md">
+<span class="material-symbols-outlined text-[24px]">moped</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Same-Day Dispatch Slots</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Order before 2:00 PM for same-day evening delivery across the city. Shipped in thermal insulated Kraft cartons with direct GPS door courier tracking.
+          </p>
+<div class="mt-auto pt-2 flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">near_me</span>
+<span>Afternoon &amp; evening delivery slots</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- COMMUNITY LOVE & AUTHENTIC KITCHEN GALLERY -->
+<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container">
+<div class="max-w-[1320px] mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<div class="flex items-center gap-2 text-secondary font-semibold font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+<span>Authentic Kitchen Moments</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-primary">Straight from Our Oven to You</h2>
+</div>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container-lowest hover:bg-surface text-on-surface font-label-md text-label-md transition-colors shadow-sm" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-secondary text-[18px]">photo_camera</span>
+<span>Follow @neeves_bakehouse</span>
+</a>
+</div>
+<!-- Authentic Visual Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-stretch">
+<!-- Customer Testimonial Card -->
+<div class="md:col-span-5 p-space-lg rounded-3xl bg-secondary-fixed text-on-secondary-fixed flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-3">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary leading-snug italic">
+              "The Kinder Nutella Tub was an absolute revelation! Packed with so much chocolate, perfectly fudgy brownie bits, and the crystal cloche cupcakes arrived in 100% pristine condition."
+            </p>
+</div>
+<div class="pt-6 flex items-center justify-between border-t border-on-secondary-fixed/10">
+<div>
+<p class="font-title-md text-title-md font-bold text-primary">Ananya &amp; Rohan S.</p>
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">Regular Cloud Bakery Customers</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[28px]">format_quote</span>
+</div>
+</div>
+<!-- Authentic Photos Mosaic -->
+<div class="md:col-span-7 grid grid-cols-2 gap-3">
+<div class="relative group rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest shadow-sm">
+<img alt="Assorted treat box fresh out of kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9TFR-ocXdZt9KGco60G0aGPsMz9QO2tgFmt6lXyHaHX3T2NdNBbzA1zSCTeMGmScH3_9INpiGiCO8mYtfZ_AWXBLftWGYyNRG_g9PHQfOhC_MX51s25w38Abupd5wFlZwu6Sfym7jgDBzLQQkJiQL-iiviKCOxdYI54kBGLEyvRwBx1lSdTThbLKvuy-ZtyKWdUuWTc8dy1w4yWQlMcIupwQgLGKEyNv924wexnS_5PY-nyTGrKki">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-surface gap-1 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">favorite</span> Treat Boxes
+            </div>
+</div>
+<div class="relative group rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest shadow-sm">
+<img alt="Fresh cloche cupcake line-up" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr5AprPc2rNEDPcgFf1fNgNhMP2v2_PKhkRbWRpfjTRxPpFYnS-YC3zipHw_shYGOWJxedu1J42DiYli8nti-BuJjCuQplQlb7Uby8opBq-A0qYqDwxqBCnF9jgqa1Dnrdeb2rybdavipLlnqGVVpfx20QI7CS5XlLiyqR4KyN09rVcEMVf-u7zl_5Bo5gdlUl3qzKWn8YDxr8-gqfPgvWw4W6HSgHKvyrBYi5hID-ZSZFe1a6HU9Z">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-surface gap-1 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">favorite</span> Cloche Pods
+            </div>
+</div>
+<div class="relative group rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest shadow-sm">
+<img alt="Cookie bites with dip bowl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRZvTfqfu_zgBOlU15GhaK0WbQvogxPMgf1XomS8MeHhYwU2N2uwQVizvNT7FCQp7YLgHpPrhRaUKCa_v2stX3-lmcsaubNDF6eR6mEbB3p1e2lTUzJ-ebTQ_gzk2gEM9F08E2PfXyCSzjLgOsUpoR2N7yc79hwpp0s8Lnn804cEtrO_A8ELysl2j-YBUWsztnC4ZnuPZQ2Rn0B_55KuExdsWT0w_NUrQomEU9rCD82jmRieVIz8tt">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-surface gap-1 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">favorite</span> Dip Bowls
+            </div>
+</div>
+<div class="relative group rounded-2xl overflow-hidden aspect-square bg-surface-container-lowest shadow-sm">
+<img alt="Single serve brownie pods freshly packed" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbA5qhaDBrigumxqvuzutfzJlytATMKcL1yBTjKFnUlUu66c4UjxEZmGApHr9gQCt83lnv00bY54mG1w_HS96ACVZCw8cJQIkp1pG8TCq--4VvTMJr7UDXz6KsCfiq83mZiOO-x9ZW2l0BlOK4sufjKoPI_ekdaAkmu_c6I-qav8q4bB9_DIsI8EmczM0Kh0VrUj542cLSQFAVGcmY4kHc1A_AWIjo_TGyZ51nv4Lvh9paD1txxhU8">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-surface gap-1 font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">favorite</span> Fresh Pods
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- STICKY BOTTOM QUICK CRAVING BOX TRAY -->
+<aside class="fixed bottom-4 left-4 right-4 max-w-xl mx-auto z-40 bg-primary-container text-surface rounded-full shadow-[0_16px_36px_rgba(43,24,16,0.35)] px-4 py-2.5 flex items-center justify-between gap-3 transform translate-y-0 transition-transform duration-300" id="craving-tray">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-secondary flex items-center justify-center text-on-secondary shrink-0">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold text-surface" id="tray-summary">Your Craving Box (1 treat)</p>
+<p class="font-label-sm text-[11px] text-on-primary-container" id="tray-price">Total: $8.50 • Same-day dispatch ready</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-4 py-2 rounded-full bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-md text-label-md font-bold transition-colors" onclick="triggerQuickCheckout()">
+        WhatsApp Order
+      </button>
+</div>
+</aside>
+<!-- TOAST NOTIFICATION CONTAINER -->
+<div class="fixed top-24 right-4 z-50 transform translate-x-full transition-transform duration-300 bg-surface-container-lowest text-primary px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2 border border-outline-variant/30" id="toast">
+<span class="material-symbols-outlined text-secondary text-[20px]">cookie</span>
+<span class="font-label-md text-label-md font-bold" id="toast-message">Added to craving box!</span>
+</div>
+</div>
+<!-- CLIENT SCRIPT FOR CART & FILTERING -->
+<script>
+  let boxItems = [
+    { name: "Caramel Loaded Kinder Nutella Tub", price: 8.50 }
+  ];
+
+  function updateTrayUI() {
+    const summary = document.getElementById("tray-summary");
+    const priceEl = document.getElementById("tray-price");
+    const totalCount = boxItems.length;
+    const totalAmount = boxItems.reduce((acc, item) => acc + item.price, 0).toFixed(2);
+
+    if (totalCount === 0) {
+      summary.textContent = "Your Craving Box is Empty";
+      priceEl.textContent = "Tap any authentic bake to add";
+    } else {
+      summary.textContent = `Your Craving Box (${totalCount} ${totalCount === 1 ? 'treat' : 'treats'})`;
+      priceEl.textContent = `Total: $${totalAmount} • Same-day dispatch ready`;
+    }
+  }
+
+  function showToast(message) {
+    const toast = document.getElementById("toast");
+    const toastMsg = document.getElementById("toast-message");
+    toastMsg.textContent = message;
+    toast.classList.remove("translate-x-full");
+    setTimeout(() => {
+      toast.classList.add("translate-x-full");
+    }, 2400);
+  }
+
+  function addToCravingBox(itemName, itemPrice) {
+    boxItems.push({ name: itemName, price: itemPrice });
+    updateTrayUI();
+    showToast(`Added: ${itemName}`);
+  }
+
+  function triggerQuickCheckout() {
+    if (boxItems.length === 0) {
+      showToast("Please add at least one sweet bake to your box!");
+      return;
+    }
+    const totalAmount = boxItems.reduce((acc, item) => acc + item.price, 0).toFixed(2);
+    const itemList = boxItems.map(i => i.name).join(", ");
+    const waUrl = `https://wa.me/?text=${encodeURIComponent("Hello Neeve's Bakehouse! I'd like to place an order for: " + itemList + " (Total: $" + totalAmount + ") for today's fresh dispatch slot.")}`;
+    window.open(waUrl, '_blank');
+  }
+
+  function filterCategory(category, buttonEl) {
+    // Style active button
+    const buttons = document.querySelectorAll(".category-btn");
+    buttons.forEach(btn => {
+      btn.classList.remove("bg-secondary", "text-on-secondary", "shadow-sm");
+      btn.classList.add("bg-surface-container", "text-on-surface");
+    });
+    buttonEl.classList.remove("bg-surface-container", "text-on-surface");
+    buttonEl.classList.add("bg-secondary", "text-on-secondary", "shadow-sm");
+
+    // Filter cards
+    const cards = document.querySelectorAll(".product-card");
+    cards.forEach(card => {
+      if (category === "all" || card.getAttribute("data-item-category") === category) {
+        card.style.display = "flex";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  }
+
+  // Initialize
+  updateTrayUI();
+</script></main><footer class="w-full bg-primary-container text-inverse-on-surface"><div class="max-w-[1320px] mx-auto px-gutter-mobile lg:px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="space-y-space-sm"><div class="flex items-center gap-space-sm"><img alt="Neeve's Bakehouse Logo" class="h-9 w-auto object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4toHYSs5A7-5v4b7vUaT3W3W8xmZauvidMJxx9hYCRqGZtiTrIIUY1an3ZnL9Xu0XHayDNQtYqibJcT_pYotEQKc1n1hh9SH49CLGNbJVdeIIBKlAy0sskjkrv4ZwCArR9jezP-kREfDJaulHoTr6vtuzTILuMI51TShKeP1OdZc4qqBtNsTQNxuyqFbb4u_CUskgh29A6W8TtwKgL9wNUSOtIwGl4iJFHpSJ-r670xRbgbcveuqR"><span class="font-headline-sm text-headline-sm text-surface">Neeve's Bakehouse</span></div><p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">Artisanal cloud kitchen bakes crafted in small batches. Made with Belgian couverture, slow-churned European butter, and delivered fresh across the city in tamper-evident crystal cloche pods.</p><div class="flex items-center gap-space-sm pt-2"><span class="material-symbols-outlined text-secondary-fixed text-[18px]">eco</span><span class="font-label-sm text-label-sm text-secondary-fixed">100% Pure Vegetarian &amp; Eggless kitchen options</span></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">How Cloud Ordering Works</h4><ol class="space-y-space-xs font-body-sm text-body-sm text-on-primary-container"><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">1.</span> Select your authentic bakes from daily limited runs</li><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">2.</span> Choose an afternoon or evening dispatch slot</li><li class="flex items-start gap-2"><span class="font-bold text-secondary-fixed">3.</span> Sealed cloche pods delivered damage-free to your door</li></ol><div class="pt-2"><a class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary text-on-secondary font-label-md text-label-md hover:bg-on-secondary-container transition-all" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[16px]">chat</span>WhatsApp Direct Order</a></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">Bakery Hours &amp; Slots</h4><div class="space-y-1 font-body-sm text-body-sm text-on-primary-container"><p><span class="text-surface font-semibold">Daily Kitchen Bake:</span> 8:00 AM – 7:00 PM</p><p><span class="text-surface font-semibold">Dispatch Runs:</span> 1:00 PM &amp; 6:00 PM</p><p class="text-label-sm text-secondary-fixed-dim pt-1">Freshness guarantee: Baked same-day, never frozen</p></div><div class="pt-2"><p class="font-label-sm text-label-sm text-on-primary-container">Follow along on Instagram: <a class="text-secondary-fixed font-semibold hover:underline" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank">@neeves_bakehouse</a></p></div></div><div class="space-y-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface">Secret Weekend Drops</h4><p class="font-body-sm text-body-sm text-on-primary-container">Join our VIP list for secret off-menu treat drops and limited holiday dessert batch alerts.</p><div class="flex items-center gap-2 pt-1"><input class="w-full px-3 py-2 rounded-lg bg-inverse-surface text-surface placeholder:text-on-surface-variant font-body-sm text-body-sm border-0 focus:outline-none focus:ring-1 focus:ring-secondary" placeholder="Your email address..." type="email"><button class="px-4 py-2 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md whitespace-nowrap hover:bg-on-secondary-container transition-all">Join</button></div></div></div><div class="border-t border-inverse-surface/40 pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-primary-container"><p>© 2025 Neeve's Bakehouse Cloud Kitchen Co. All handcrafted rights reserved.</p><div class="flex items-center gap-space-md"><a class="hover:text-surface transition-colors" href="https://instagram.com/neeves_bakehouse" rel="noopener noreferrer" target="_blank">Instagram</a><a class="hover:text-surface transition-colors" href="https://wa.me/" rel="noopener noreferrer" target="_blank">WhatsApp Kitchen</a><a class="hover:text-surface transition-colors" href="#">Dietary &amp; Allergen Guide</a></div></div></div></footer>
+
+</body></html>

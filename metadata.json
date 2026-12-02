@@ -1,0 +1,8 @@
+{
+  "name": "Neeve's Bakehouse",
+  "description": "Artisanal small-batch cloud bakery menu, bespoke Craving Box builder, and direct checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
